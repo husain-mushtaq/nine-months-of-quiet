@@ -1,0 +1,10 @@
+type,indicator_defanged,role
+ipv4,82[.]221[.]136[.]26,Fake download page
+ipv4,5[.]252[.]153[.]241,Tool and tasking server
+ipv4,45[.]125[.]66[.]32,Encrypted C2 (port 2917)
+ipv4,45[.]125[.]66[.]252,Encrypted C2
+domain,authenticatoor[.]org,Seen in victim DNS during infection
+domain,google-authenticator[.]burleson-appliance[.]net,Seen in victim DNS during infection
+domain,appointedtimeagriculture[.]com,Seen in victim DNS during infection
+path,C:\ProgramData\huo\,Dropped tools
+path,C:\ProgramData\jsLeow\,RunRH script drop

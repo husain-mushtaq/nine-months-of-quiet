@@ -1,0 +1,9 @@
+# Never commit captures or samples
+*.pcap
+*.pcapng
+obj/
+AssembledFiles/
+*.exe
+*.dll
+*.ps1
+*.vbs
